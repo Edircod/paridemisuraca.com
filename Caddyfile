@@ -14,6 +14,13 @@
 		-Server
 	}
 
+	# Without these the browser asks again for every file on each visit.
+	# /_astro/* names change with the content, so they can be kept for a year.
+	@hashed path /_astro/*
+	header @hashed Cache-Control "public, max-age=31536000, immutable"
+	@assets path /fonts/* /photos/* *.png *.webp *.jpg *.svg *.ico
+	header @assets Cache-Control "public, max-age=604800"
+
 	root * /app/dist
 
 	encode {
