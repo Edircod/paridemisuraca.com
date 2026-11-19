@@ -1,0 +1,30 @@
+# Used by the self-hosted build (Railpack). Same as its default, minus the
+# fallback to /index.html: a missing page must answer 404, not the home page.
+{
+	admin off
+	persist_config off
+	auto_https off
+}
+
+:{$PORT:80} {
+	respond /health 200
+
+	header {
+		X-Content-Type-Options "nosniff"
+		-Server
+	}
+
+	root * /app/dist
+
+	encode {
+		gzip
+		zstd
+	}
+
+	try_files {path} {path}.html {path}/index.html
+
+	file_server {
+		hide .git
+		hide .env*
+	}
+}
