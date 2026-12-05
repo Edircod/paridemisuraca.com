@@ -5,6 +5,7 @@ export const links = {
   fiverr: 'https://www.fiverr.com/paridemisuraca',
   linkedin: 'https://www.linkedin.com/in/paride-misuraca/',
   github: 'https://github.com/Edircod',
+  bandia: 'https://bandia.ai',
 };
 
 export type Drawing = 'erp' | 'apps' | 'agents' | 'api' | 'shop' | 'sites' | 'desktop';
@@ -196,6 +197,8 @@ export const copy = {
       copied: 'Copiata',
       subject: 'Nuovo messaggio da paridemisuraca.com',
       vat: 'P.IVA 03158020846',
+      alsoMade: 'Ho creato anche',
+      bandia: 'BandIA, bandi pubblici e gare d’appalto',
     },
     scrollerEnd: 'Parliamone / Let’s talk / ',
     chart: {
@@ -366,6 +369,8 @@ export const copy = {
       copied: 'Copied',
       subject: 'New message from paridemisuraca.com',
       vat: 'VAT IT03158020846',
+      alsoMade: 'I also built',
+      bandia: 'BandIA, Italian public tenders and grants',
     },
     scrollerEnd: 'Let’s talk / Parliamone / ',
     chart: {

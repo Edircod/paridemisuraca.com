@@ -74,7 +74,11 @@ const channels = [
   <div class="end">
     <Scroller text={copy[lang].scrollerEnd} speed={-60} />
   </div>
-  <p class="colophon">© Paride Misuraca · {t.vat}</p>
+  <p class="colophon">
+    © Paride Misuraca · {t.vat}<span class="made"
+      ><span class="dot"> · </span>{t.alsoMade}{' '}<a href={links.bandia} target="_blank" rel="noopener">{t.bandia}</a></span
+    >
+  </p>
 </section>
 
 <style>
@@ -227,6 +231,9 @@ const channels = [
     .channels li a:hover svg {
       transform: translate(2px, -2px);
     }
+    .colophon a:hover {
+      color: var(--paper);
+    }
   }
 
   .end {
@@ -238,6 +245,9 @@ const channels = [
     font-size: 0.875rem;
     color: var(--mute);
   }
+  .colophon a {
+    transition: color 200ms ease;
+  }
 
   @media (max-width: 860px) {
     .form,
@@ -246,6 +256,14 @@ const channels = [
     }
     .channels {
       margin-top: 64px;
+    }
+    .made {
+      display: block;
+      margin-top: 6px;
+      text-wrap: balance;
+    }
+    .dot {
+      display: none;
     }
   }
 </style>
